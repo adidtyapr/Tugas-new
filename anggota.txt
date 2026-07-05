@@ -1,0 +1,3 @@
+Mahasiswa;Tegar;0035
+Dosen;Pak Rangga;001
+Karyawan;Rizki;0036
